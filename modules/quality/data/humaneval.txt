@@ -1,0 +1,11 @@
+HumanEval | full 164 | greedy chat Pass@1 | Transformers BF16 KV roundtrip simulation
+Reference replay 164/164 | cap 1024 | capped outputs evaluated as-is
+policy   pass       Pass@1   cap  restricted
+BF16    133/164   81.098%     0      0
+TH_A    134/164   81.707%     0      0
+CH_A    132/164   80.488%     0      0
+Paired differences, exact two-sided McNemar tests. Primary CH_A minus BF16.
+TH_A minus BF16 +0.610 pp | lost 6 gained 7 | p=1
+CH_A minus BF16 -0.610 pp | lost 2 gained 1 | p=1
+CH_A minus TH_A -1.220 pp | lost 7 gained 5 | p=0.774414
+Original HumanEval tests with local chat extraction and restricted stdlib. No performance or equivalence claim.

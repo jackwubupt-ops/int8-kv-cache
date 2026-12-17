@@ -1,0 +1,20 @@
+EXP23 | tok/s | round deltas in % | REVIEWS are descriptive
+Input x B       Native    Fused   Cached    vs Fused  vs native    C/N by round
+1920 x 1        50.705   51.154   51.247    +0.182%    +1.068%   +1.519 +0.595 +1.659 +0.513
+1920 x 4       141.464  139.357  139.835    +0.343%    -1.151%   +0.120 -1.770 -1.119 -1.816
+3968 x 1        43.378   43.855   43.894    +0.090%    +1.189%   +1.007 +2.478 +0.419 +0.859
+3968 x 2        68.065   67.824   67.947    +0.180%    -0.174%   -0.158 +0.799 -1.899 +0.578
+8064 x 1        32.715   32.961   33.092    +0.396%    +1.153%   +0.205 +2.432 -0.049 +2.060
+Suite           68.702   68.765   68.937    +0.250%    +0.342%   +0.440 +0.870 -0.367 +0.429
+Primary: Cached vs native BF16 at 8064 x 1. Other contrasts descriptive.
+Fixed shapes. No accuracy, memory or online serving claim.
+REVIEW 1920 x 1 mixed signs vs_fused_per_round_pct
+REVIEW 1920 x 4 mixed signs vs_fused_per_round_pct
+REVIEW 1920 x 4 mixed signs vs_native_per_round_pct
+REVIEW 3968 x 1 mixed signs vs_fused_per_round_pct
+REVIEW 3968 x 1 mixed signs vs_fused_by_first_pct
+REVIEW 3968 x 2 mixed signs vs_fused_per_round_pct
+REVIEW 3968 x 2 mixed signs vs_native_per_round_pct
+REVIEW 8064 x 1 mixed signs vs_fused_per_round_pct
+REVIEW 8064 x 1 mixed signs vs_native_per_round_pct
+REVIEW Suite mixed signs vs_native_per_round_pct

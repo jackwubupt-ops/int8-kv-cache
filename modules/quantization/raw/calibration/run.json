@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/openai/grade-school-math/blob/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+  "train_questions_sha256": "d1d1f6f7ca3b6cfab3b57b12b6f4a2290d990c6b162807d8b49880cbac442cda",
+  "checkpoints": [
+    8,
+    64
+  ],
+  "calibration_max_new_tokens": 256,
+  "operator_max_new_tokens": 32,
+  "quantile": 0.999,
+  "prompts": [
+    "Explain how a hash table handles collisions.",
+    "Why does the moon always show the same face to Earth?",
+    "Write a Python function that reverses a linked list.",
+    "Summarize the causes of the 1929 stock market crash in three sentences.",
+    "What is the difference between TCP and UDP?",
+    "Give three tips for writing clear technical documentation.",
+    {
+      "generator": "int8kv.prompts.make_needle_prompt",
+      "n_facts": 100,
+      "seed": 0,
+      "sha256": "5e768a419d89df2c1ad558d122ea8c9e04a0d9e72910c8757495766b3a0d4b61"
+    }
+  ]
+}

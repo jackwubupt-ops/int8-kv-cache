@@ -1,0 +1,16 @@
+EXP09 sensitivity only: replace only exact-prefix, completed replays. Other scores unchanged.
+INCOMPLETE: one or more prefixes changed or hit the new cap. Keep original EXP09 as primary.
+EXP09 GSM8K | n=128 | max_new_tokens=2048 | EOS and final numeric box required
+config   correct    accuracy   cap  no_numeric_box
+BF16     114/128     89.062%     1    1
+TH_A     112/128     87.500%     0    1
+CH_A     115/128     89.844%     0    0
+MIX_A    114/128     89.062%     1    1
+Paired comparisons: right minus left in pp | left only / right only | exact two-sided McNemar p
+BF16 vs TH_A: -1.562 pp | 4/2 | p=0.6875
+BF16 vs CH_A: +0.781 pp | 2/3 | p=1
+BF16 vs MIX_A: +0.000 pp | 2/2 | p=1
+TH_A vs CH_A: +2.344 pp | 3/6 | p=0.507812
+TH_A vs MIX_A: +1.562 pp | 3/5 | p=0.726562
+CH_A vs MIX_A: -0.781 pp | 4/3 | p=1
+Primary: CH_A vs MIX_A. Other pairs exploratory. No equivalence, speed or memory claim.

@@ -1,0 +1,21 @@
+EXP18 | full | raw logits on archived Pair_buf histories
+input B   repeat/ref   staged/ref   fused/ref   fused/staged   top1 matches (including prefill)
+  128 1         64/64        64/64        64/64        64/64
+ 1024 1         64/64        63/64        64/64        63/64
+  128 4       256/256      254/256      254/256      254/256
+ 1024 4       256/256      254/256      255/256      255/256
+Archived first-divergence cases reproduced: 5/5
+WARNING Preflight attention not bitwise equal
+WARNING 128/1 nonexact attention
+WARNING 1024/1 nonexact attention
+WARNING 1024/1 staged_vs_pair_buf changes: 1 top1, max logit delta 0.875
+WARNING 1024/1 fused_vs_staged changes: 1 top1, max logit delta 0.875
+WARNING 128/4 nonexact attention
+WARNING 128/4 staged_vs_pair_buf changes: 2 top1, max logit delta 0.75
+WARNING 128/4 fused_vs_pair_buf changes: 2 top1, max logit delta 0.625
+WARNING 128/4 fused_vs_staged changes: 2 top1, max logit delta 0.71875
+WARNING 1024/4 nonexact attention
+WARNING 1024/4 staged_vs_pair_buf changes: 2 top1, max logit delta 0.75
+WARNING 1024/4 fused_vs_pair_buf changes: 1 top1, max logit delta 1.03125
+WARNING 1024/4 fused_vs_staged changes: 1 top1, max logit delta 0.90625
+Forced tokens excluded from scoring. See first.json, flips.json and summary.json. No task accuracy or speed metric.

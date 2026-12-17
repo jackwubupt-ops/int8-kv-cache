@@ -1,0 +1,27 @@
+EXP15 | full | warmed, offline. Triton tests passed.
+mode      input B  out_tok/s batch_ms  TTFT_ms TPOT_ms sampled_max_MiB
+native      128 1      59.13  1083.97   22.656  16.878 15736.000 worker NVML MiB
+native     1024 1      55.01  1162.81   92.873  17.050 15868.000 worker NVML MiB
+native      128 4     223.60  1142.60        -       - 15868.000 worker NVML MiB
+native     1024 4     171.85  1486.47        -       - 16368.000 worker NVML MiB
+full        128 1      50.68  1262.34   23.519  19.688 15458.000 worker NVML MiB
+full       1024 1      48.01  1331.91   93.168  19.622 15610.000 worker NVML MiB
+full        128 4     189.86  1350.46        -       - 15610.000 worker NVML MiB
+full       1024 4     154.25  1658.31        -       - 16110.000 worker NVML MiB
+pair        128 1      50.69  1264.01   23.592  19.749 15458.000 worker NVML MiB
+pair       1024 1      47.51  1336.23   93.300  19.953 15610.000 worker NVML MiB
+pair        128 4     186.85  1382.85        -       - 15610.000 worker NVML MiB
+pair       1024 4     158.72  1610.11        -       - 16110.000 worker NVML MiB
+active      128 1      50.75  1258.94   23.526  19.779 15458.000 worker NVML MiB
+active     1024 1      48.01  1333.10   93.639  19.798 15610.000 worker NVML MiB
+active      128 4     191.57  1330.80        -       - 15610.000 worker NVML MiB
+active     1024 4     151.86  1686.16        -       - 16110.000 worker NVML MiB
+128/1 pair: 320/320 match, vs full 1.0002x, vs pair 1.0000x, vs native 0.8573x
+128/1 active: 320/320 match, vs full 1.0012x, vs pair 1.0011x, vs native 0.8583x
+1024/1 pair: 320/320 match, vs full 0.9897x, vs pair 1.0000x, vs native 0.8638x
+1024/1 active: 320/320 match, vs full 1.0001x, vs pair 1.0104x, vs native 0.8728x
+128/4 pair: 1280/1280 match, vs full 0.9842x, vs pair 1.0000x, vs native 0.8356x
+128/4 active: 1280/1280 match, vs full 1.0090x, vs pair 1.0253x, vs native 0.8568x
+1024/4 pair: 1280/1280 match, vs full 1.0290x, vs pair 1.0000x, vs native 0.9236x
+1024/4 active: 1280/1280 match, vs full 0.9845x, vs pair 0.9568x, vs native 0.8837x
+Main comparison: active / pair for each workload. Ratios are aggregate throughput. Fixed engine order. Check memory scope in summary.json.

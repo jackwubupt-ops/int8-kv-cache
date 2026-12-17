@@ -1,0 +1,19 @@
+{
+  "dtype": "bfloat16",
+  "tp_size": 1,
+  "attention_backend": "triton",
+  "sampling_backend": "pytorch",
+  "skip_tokenizer_init": true,
+  "disable_cuda_graph": true,
+  "disable_radix_cache": true,
+  "disable_overlap_schedule": true,
+  "disable_custom_all_reduce": true,
+  "mem_fraction_static": 0.82,
+  "max_total_tokens": 2048,
+  "context_length": 1024,
+  "max_running_requests": 1,
+  "chunked_prefill_size": -1,
+  "page_size": 1,
+  "random_seed": 7104,
+  "disable_cuda_graph_padding": true
+}

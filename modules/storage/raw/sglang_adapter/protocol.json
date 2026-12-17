@@ -1,0 +1,7 @@
+{
+  "experiment": "EXP12",
+  "source_hash": "791077e4cfd5de004769cc9ff6452e6ecb000c7fd6f6b358289d91cacebe50ad",
+  "scale_hash": "9c14a4cd4517f752110f5c893aba2bc162d5b212c4eebb50e43647c8ac9b68c3",
+  "engine": "SGLang offline / TP1 / Triton / PyTorch sampler",
+  "scope": "CH_A BF16 roundtrip vs INT8 resident, transient per-layer BF16 reads. No speed or task score."
+}

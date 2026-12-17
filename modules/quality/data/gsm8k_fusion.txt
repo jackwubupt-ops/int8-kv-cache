@@ -1,0 +1,11 @@
+EXP19 | GSM8K n=128 | CH_A INT8 | free generation | EOS + numeric box
+mode          correct  accuracy   cap  missing_box
+pair_buf     122/128   95.312%    0    0
+staged       122/128   95.312%    0    0
+fused        121/128   94.531%    0    0
+Candidate minus reference | ref only / candidate only | exact two-sided McNemar
+fused_vs_pair_buf -0.781 pp | 1/0 | p=1 | differing sequences 63/128
+fused_vs_staged -0.781 pp | 1/0 | p=1 | differing sequences 67/128
+staged_vs_pair_buf +0.000 pp | 1/1 | p=1 | differing sequences 66/128
+Primary: fused vs pair_buf. Other comparisons exploratory. No equivalence or speed claim.
+REVIEW Attention not bitwise equal within numerical limits

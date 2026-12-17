@@ -1,0 +1,16 @@
+EXP16 | full | single engine | output tokens/s
+input   B      pair    active    pair_buf  active_buf  active/pair   active_buf/pair_buf
+  128   1      51.01     51.15     51.56     51.37       1.0028x            0.9962x
+   reuse ratios: pair 1.0109x, active 1.0043x
+ 1024   1      49.05     48.79     49.91     49.91       0.9947x            1.0000x
+   reuse ratios: pair 1.0175x, active 1.0230x
+  128   4     192.64    192.40    195.74    195.28       0.9988x            0.9977x
+   reuse ratios: pair 1.0161x, active 1.0150x
+ 1024   4     157.67    158.02    159.98    159.50       1.0022x            0.9970x
+   reuse ratios: pair 1.0147x, active 1.0094x
+CUDA events, repeated single-layer calls in us: slots, full, contiguous, scattered
+129  37.888  37.775  37.925
+764  35.231  34.227  34.668
+1025  34.217  34.529  34.319
+4348  35.359  34.934  34.975
+No native comparison, throughput only. Shared scratch allocated in all tests.

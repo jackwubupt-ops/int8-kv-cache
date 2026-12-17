@@ -1,0 +1,39 @@
+EXP28 | FULL | native BF16 vs Cached INT8
+A. CUDA stream ms/step after prefill. Negative latency delta favors Cached.
+input x batch + output | TPOT N/C | delta | forward-only N/C | wall throughput delta
+3520x4 + 64 | 18.477/19.001 | +2.84% MIXED | 18.000/18.528 | -1.52%
+7040x2 + 64 | 18.375/18.948 | +3.12% HIGHER_ALL | 17.912/18.436 | -1.10%
+512x1 + 512 | 17.071/16.834 | -1.39% LOWER_ALL | 16.638/16.419 | +0.43%
+512x4 + 512 | 17.802/17.811 | +0.05% MIXED | 17.337/17.339 | +0.03%
+1920x1 + 512 | 17.170/16.995 | -1.02% LOWER_ALL | 16.755/16.576 | +1.13%
+1920x4 + 512 | 17.946/18.291 | +1.92% HIGHER_ALL | 17.476/17.842 | -2.78%
+3072x1 + 512 | 17.498/17.194 | -1.73% LOWER_ALL | 17.057/16.759 | +1.36%
+3072x4 + 512 | 18.391/18.880 | +2.66% HIGHER_ALL | 17.898/18.416 | -3.18%
+6656x1 + 512 | 17.865/17.588 | -1.55% LOWER_ALL | 17.418/17.139 | +1.21%
+6656x2 + 512 | 18.526/18.909 | +2.06% HIGHER_ALL | 18.078/18.436 | -2.02%
+B. Separate CUDA event diagnostics, us/layer incl KV write, early decode. Native / Staged / Cached
+3520x4 | 67.04 / 110.39 / 91.58 | staged restore 22.24
+7040x2 | 66.38 / 105.43 / 87.78 | staged restore 21.72
+512x1 | 35.03 / 56.21 / 26.91 | staged restore 21.47
+512x4 | 31.86 / 70.72 / 48.97 | staged restore 22.80
+1920x1 | 34.33 / 61.22 / 36.73 | staged restore 21.88
+1920x4 | 51.79 / 85.70 / 59.45 | staged restore 22.25
+3072x1 | 44.18 / 68.91 / 47.92 | staged restore 22.79
+3072x4 | 55.47 / 101.19 / 85.86 | staged restore 21.88
+6656x1 | 57.83 / 73.30 / 50.71 | staged restore 22.27
+6656x2 | 84.09 / 101.44 / 79.67 | staged restore 21.80
+C. Synthetic retrieval, BF16/Cached | exact format | code-only | pairs
+512 | 50/50 | 50/50 | 50
+4096 | 48/48 | 48/48 | 50
+8064 | 50/42 | 50/42 | 50
+kineto_native CAPTURED
+kineto_wide CAPTURED
+ncu NOT_FOUND
+Attribution: Cached minus native, ms per full call. Separate timing runs, residual includes noise.
+3520x4 | prefill_forward_ms=+3.98 decode_window_ms=+33.06 residual_ms=+0.83 wall_ms=+37.86
+7040x2 | prefill_forward_ms=+4.78 decode_window_ms=+36.12 residual_ms=-12.48 wall_ms=+28.42
+3072x4 | prefill_forward_ms=+2.68 decode_window_ms=+250.20 residual_ms=+89.54 wall_ms=+342.43
+Primary: 3072x4 TPOT, 512 outputs (full only). First packet, one-token call and forward events are separate.
+Residual uses different calls and is not a direct IPC or launch measurement. Retrieval is synthetic.
+NOTE ncu NOT_FOUND
+Validation PASS_WITH_NOTES

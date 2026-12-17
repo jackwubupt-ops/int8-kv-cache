@@ -1,0 +1,6 @@
+{
+  "dtype": "torch.int8",
+  "slots": 8193,
+  "payload": 234909696,
+  "step_bytes": 114688
+}

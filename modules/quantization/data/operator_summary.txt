@@ -1,0 +1,8 @@
+EXP10 CH | real CUDA INT8 x INT8 -> INT32 | 16 fixed prefixes x 28 layers x 16 positions
+QK and PV each checked against 1792 exact reference products. Max absolute integer errors: 0, 0.
+A_KV         relative L2 2.31933%
+Q_only       relative L2 4.08026%
+B_QP         relative L2 5.51907%
+Q_vs_A       relative L2 3.29842%
+B_vs_Q       relative L2 3.46847%
+A, Q_only, B measured against FP32 attention on captured BF16 inputs. Local operator validation only.

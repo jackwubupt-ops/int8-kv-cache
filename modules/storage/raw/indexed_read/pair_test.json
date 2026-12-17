@@ -1,0 +1,30 @@
+[
+  {
+    "count": 1,
+    "slots": 8193,
+    "full": true,
+    "active": true,
+    "untouched": true
+  },
+  {
+    "count": 129,
+    "slots": 8193,
+    "full": true,
+    "active": true,
+    "untouched": true
+  },
+  {
+    "count": 764,
+    "slots": 8193,
+    "full": true,
+    "active": true,
+    "untouched": true
+  },
+  {
+    "count": 4348,
+    "slots": 8193,
+    "full": true,
+    "active": true,
+    "untouched": true
+  }
+]

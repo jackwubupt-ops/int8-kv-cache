@@ -1,0 +1,6 @@
+{
+  "dtype": "torch.bfloat16",
+  "slots": 8193,
+  "payload": 469819392,
+  "step_bytes": 0
+}

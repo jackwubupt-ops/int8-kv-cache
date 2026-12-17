@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-/dist/
-*.pt
-*.safetensors
-/exp*_sgl/
-/venv*/
-/models/
-*.log

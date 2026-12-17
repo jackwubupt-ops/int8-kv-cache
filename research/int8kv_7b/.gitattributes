@@ -1,3 +1,0 @@
-# Preserve the byte digests of experiment snapshots and original CSV exports.
-src/** -text -whitespace
-results/*.csv -text whitespace=cr-at-eol

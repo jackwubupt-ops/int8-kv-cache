@@ -1,0 +1,19 @@
+EXP13  |  offline  |  full  |  measured after warmup
+mode        input  batch  out_tok/s  batch_ms   TTFT_ms   TPOT_ms    sampled_max_MiB
+native        128     1      58.37   1097.90    22.867    17.176  15736.000 worker NVML MiB
+native       1024     1      53.64   1192.60    93.638    17.363  15868.000 worker NVML MiB
+native        128     4     212.89   1189.30         -         -  15868.000 worker NVML MiB
+native       1024     4     167.46   1544.27         -         -  16368.000 worker NVML MiB
+reference     128     1      46.41   1381.42    24.399    21.509  15738.000 worker NVML MiB
+reference    1024     1      43.51   1474.45    94.791    21.632  15870.000 worker NVML MiB
+reference     128     4     172.42   1481.47         -         -  15870.000 worker NVML MiB
+reference    1024     4     143.48   1785.15         -         -  16370.000 worker NVML MiB
+int8          128     1      44.99   1422.20    26.243    21.853  15474.000 worker NVML MiB
+int8         1024     1      44.17   1451.61    97.143    21.591  15622.000 worker NVML MiB
+int8          128     4     176.14   1454.63         -         -  15622.000 worker NVML MiB
+int8         1024     4     144.54   1767.51         -         -  16122.000 worker NVML MiB
+128/1: CH_A equal 320/320, INT8/native 0.771x, INT8/reference 0.969x
+1024/1: CH_A equal 320/320, INT8/native 0.824x, INT8/reference 1.015x
+128/4: CH_A equal 1280/1280, INT8/native 0.827x, INT8/reference 1.022x
+1024/4: CH_A equal 1280/1280, INT8/native 0.863x, INT8/reference 1.007x
+Memory scope is worker or whole device as marked; snapshots are not absolute peak. TTFT and TPOT use separate B=1 streaming trials.

@@ -1,0 +1,369 @@
+{
+  "pools": {
+    "native": {
+      "dtype": "torch.bfloat16",
+      "slots": 8193,
+      "payload": 469819392,
+      "step_bytes": 0
+    },
+    "full": {
+      "dtype": "torch.int8",
+      "slots": 8193,
+      "payload": 234909696,
+      "step_bytes": 114688
+    },
+    "pair": {
+      "dtype": "torch.int8",
+      "slots": 8193,
+      "payload": 234909696,
+      "step_bytes": 114688
+    },
+    "active": {
+      "dtype": "torch.int8",
+      "slots": 8193,
+      "payload": 234909696,
+      "step_bytes": 114688
+    }
+  },
+  "measurements": [
+    {
+      "mode": "native",
+      "input": 128,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 59.12598104414702,
+      "median_batch_ms": 1083.9679641649127,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 109,
+        "max_mib": 15736.0,
+        "median_mib": 15736.0
+      },
+      "ttft_ms": 22.65573525801301,
+      "tpot_ms": 16.87815987933723
+    },
+    {
+      "mode": "native",
+      "input": 1024,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 55.00693453178104,
+      "median_batch_ms": 1162.8053290769458,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 116,
+        "max_mib": 15868.0,
+        "median_mib": 15868.0
+      },
+      "ttft_ms": 92.87336794659495,
+      "tpot_ms": 17.050351489276167
+    },
+    {
+      "mode": "native",
+      "input": 128,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 223.59893298551106,
+      "median_batch_ms": 1142.598417121917,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 57,
+        "max_mib": 15868.0,
+        "median_mib": 15868.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "native",
+      "input": 1024,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 171.84908509126407,
+      "median_batch_ms": 1486.4660380408168,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 75,
+        "max_mib": 16368.0,
+        "median_mib": 16368.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "full",
+      "input": 128,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 50.68255158215087,
+      "median_batch_ms": 1262.3388729989529,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 126,
+        "max_mib": 15458.0,
+        "median_mib": 15456.0
+      },
+      "ttft_ms": 23.51914392784238,
+      "tpot_ms": 19.687544192290968
+    },
+    {
+      "mode": "full",
+      "input": 1024,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 48.00732562493313,
+      "median_batch_ms": 1331.9126307033002,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 133,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": 93.16794387996197,
+      "tpot_ms": 19.622115381357688
+    },
+    {
+      "mode": "full",
+      "input": 128,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 189.8577749603907,
+      "median_batch_ms": 1350.4610802046955,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 68,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "full",
+      "input": 1024,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 154.2450723332034,
+      "median_batch_ms": 1658.3113130182028,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 83,
+        "max_mib": 16110.0,
+        "median_mib": 16110.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "pair",
+      "input": 128,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 50.690792561074005,
+      "median_batch_ms": 1264.0117411501706,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 126,
+        "max_mib": 15458.0,
+        "median_mib": 15456.0
+      },
+      "ttft_ms": 23.591822013258934,
+      "tpot_ms": 19.748982219468978
+    },
+    {
+      "mode": "pair",
+      "input": 1024,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 47.51496670169408,
+      "median_batch_ms": 1336.2340619787574,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 135,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": 93.2998233474791,
+      "tpot_ms": 19.952737696705356
+    },
+    {
+      "mode": "pair",
+      "input": 128,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 186.8486864485891,
+      "median_batch_ms": 1382.8454785980284,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 69,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "pair",
+      "input": 1024,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 158.72163034601206,
+      "median_batch_ms": 1610.1088840514421,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 81,
+        "max_mib": 16110.0,
+        "median_mib": 16110.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "active",
+      "input": 128,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 50.74553258025327,
+      "median_batch_ms": 1258.937573991716,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 127,
+        "max_mib": 15458.0,
+        "median_mib": 15456.0
+      },
+      "ttft_ms": 23.526277858763933,
+      "tpot_ms": 19.77863609938631
+    },
+    {
+      "mode": "active",
+      "input": 1024,
+      "batch": 1,
+      "output_per_request": 64,
+      "output_tokens_s": 48.010589830649046,
+      "median_batch_ms": 1333.0960827879608,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 134,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": 93.63868925720453,
+      "tpot_ms": 19.79822895327021
+    },
+    {
+      "mode": "active",
+      "input": 128,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 191.57292571811436,
+      "median_batch_ms": 1330.8010287582874,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 67,
+        "max_mib": 15610.0,
+        "median_mib": 15610.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    },
+    {
+      "mode": "active",
+      "input": 1024,
+      "batch": 4,
+      "output_per_request": 64,
+      "output_tokens_s": 151.85915781768946,
+      "median_batch_ms": 1686.1618519760668,
+      "memory": {
+        "scope": "worker NVML MiB",
+        "samples": 84,
+        "max_mib": 16110.0,
+        "median_mib": 16110.0
+      },
+      "ttft_ms": null,
+      "tpot_ms": null
+    }
+  ],
+  "paired": [
+    {
+      "input": 128,
+      "batch": 1,
+      "mode": "pair",
+      "matching": 320,
+      "total": 320,
+      "over_native": 0.8573353315393651,
+      "over_full": 1.0001625999217851,
+      "over_pair": 1.0
+    },
+    {
+      "input": 128,
+      "batch": 1,
+      "mode": "active",
+      "matching": 320,
+      "total": 320,
+      "over_native": 0.8582611515970212,
+      "over_full": 1.001242656419938,
+      "over_pair": 1.0010798809096013
+    },
+    {
+      "input": 1024,
+      "batch": 1,
+      "mode": "pair",
+      "matching": 320,
+      "total": 320,
+      "over_native": 0.8637995755651795,
+      "over_full": 0.9897440876610019,
+      "over_pair": 1.0
+    },
+    {
+      "input": 1024,
+      "batch": 1,
+      "mode": "active",
+      "matching": 320,
+      "total": 320,
+      "over_native": 0.872809769155746,
+      "over_full": 1.0000679939087092,
+      "over_pair": 1.0104308844845995
+    },
+    {
+      "input": 128,
+      "batch": 4,
+      "mode": "pair",
+      "matching": 1280,
+      "total": 1280,
+      "over_native": 0.835642120263144,
+      "over_full": 0.9841508281005116,
+      "over_pair": 1.0
+    },
+    {
+      "input": 128,
+      "batch": 4,
+      "mode": "active",
+      "matching": 1280,
+      "total": 1280,
+      "over_native": 0.8567703036871293,
+      "over_full": 1.009033871581406,
+      "over_pair": 1.025283770302689
+    },
+    {
+      "input": 1024,
+      "batch": 4,
+      "mode": "pair",
+      "matching": 1280,
+      "total": 1280,
+      "over_native": 0.9236105636624111,
+      "over_full": 1.0290223729360917,
+      "over_pair": 1.0
+    },
+    {
+      "input": 1024,
+      "batch": 4,
+      "mode": "active",
+      "matching": 1280,
+      "total": 1280,
+      "over_native": 0.8836774297462303,
+      "over_full": 0.9845316645814147,
+      "over_pair": 0.9567641000576768
+    }
+  ],
+  "warnings": []
+}

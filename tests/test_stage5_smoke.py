@@ -1,7 +1,7 @@
 """Run the stage 5 scripts end to end on a tiny random model (calibrate -> operator A/B -> eval)."""
 import json
 
-from tests.test_experiments_smoke import COMMON, load_script, tiny_model  # noqa: F401
+from tests.tiny_model import COMMON, load_script, tiny_model  # noqa: F401
 
 
 def test_calibrate_operator_and_eval_chain(tiny_model, tmp_path):  # noqa: F811

@@ -1,0 +1,19 @@
+EXP06 GSM8K | n=32 | max_new_tokens=512 | seed=7104
+Config  Correct    Accuracy   Hit-cap(no EOS)   Missing box
+BF16      30/32      93.75%            3                2
+TH_A      31/32      96.88%            1                1
+CH_A      30/32      93.75%            3                3
+CH_Q      29/32      90.62%            2                2
+CH_B      30/32      93.75%            1                2
+TH_B      30/32      93.75%            3                3
+Left vs right: right-minus-left (pp), left-only, right-only, exact McNemar p
+BF16 vs TH_A  +3.12 pp   -0 / +1   p=1.0000
+BF16 vs CH_A  +0.00 pp   -0 / +0   p=1.0000
+BF16 vs CH_Q  -3.12 pp   -2 / +1   p=1.0000
+BF16 vs CH_B  +0.00 pp   -2 / +2   p=1.0000
+BF16 vs TH_B  +0.00 pp   -0 / +0   p=1.0000
+TH_A vs CH_A  -3.12 pp   -1 / +0   p=1.0000
+TH_B vs CH_B  +0.00 pp   -2 / +2   p=1.0000
+CH_A vs CH_Q  -3.12 pp   -2 / +1   p=1.0000
+CH_Q vs CH_B  +3.12 pp   -1 / +2   p=1.0000
+CH_A vs CH_B  +0.00 pp   -2 / +2   p=1.0000

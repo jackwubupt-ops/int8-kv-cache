@@ -1,0 +1,12 @@
+EXP20 | offline fixed length | full
+input  B   native    fused   pooled    N->F      F->N    sampled worker MiB saved
+  128  1    58.50    57.75   -1.27%   1.0002x   0.9745x  +260.0 / +238.0
+ 1024  1    54.76    54.23   -0.96%   0.9945x   0.9863x  +240.0 / +240.0
+  128  4   221.83   218.58   -1.46%   0.9868x   0.9838x  +240.0 / +240.0
+ 1024  4   173.77   171.36   -1.39%   0.9811x   0.9913x  +240.0 / +240.0
+ 1920  1    50.71    51.47   +1.50%   1.0187x   1.0112x  +240.0 / +240.0
+ 1920  4   141.63   139.95   -1.19%   0.9901x   0.9861x  +240.0 / +240.0
+Both order ratios = fused / native. Pooled rate = total tokens / timed wall seconds.
+Memory sampled separately after warmup. KV bytes exclude extra allocations. No task score or serving claim.
+REVIEW Nonexact attention within diagnostic tolerances
+REVIEW 128x1: throughput ranking changed with order

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+modules/**/src/** -text -whitespace
+modules/**/raw/** -text
+modules/**/data/** -text
+data/gsm8k/test.jsonl -text
+*.gz binary
+*.zip binary
+*.pdf binary

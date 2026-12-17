@@ -1,0 +1,5 @@
+EXP12 | SGLang offline | PASS
+reference: torch.bfloat16 | 2049 slots | 112.055 MiB | writes=1792, verified reads=3584
+int8: torch.int8 | 2049 slots | 56.027 MiB | writes=1792, verified reads=3584
+Greedy tokens matched 64/64 | write traces equal: True
+Diagnostic readback and CPU hashes are enabled. No latency, accuracy or service-memory claims.

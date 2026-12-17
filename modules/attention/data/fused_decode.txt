@@ -1,0 +1,19 @@
+EXP17b | full | single engine | output tokens/s
+input   B   pair_buf    staged     fused    fused/staged    fused/pair_buf    staged vs fused tokens
+  128   1      52.55     56.99     58.15        1.0205x         1.1068x    384/384
+ 1024   1      50.41     53.98     54.79        1.0150x         1.0870x    30/384
+  128   4     198.33    209.05    219.81        1.0515x         1.1083x    1530/1536
+ 1024   4     160.78    164.55    170.12        1.0339x         1.0581x    1530/1536
+Preflight unequal elements: 11/57344, max pair relative L2: 3.02202e-05
+WARNING Preflight: 5/7 nonexact; within diagnostic tolerances
+WARNING 128/1: 19/28 nonexact layers; within diagnostic tolerances
+WARNING 1024/1: 17/28 nonexact layers; within diagnostic tolerances
+WARNING 1024/1 fused_over_staged token differences
+WARNING 1024/1 staged_over_pair_buf token differences
+WARNING 128/4: 27/28 nonexact layers; within diagnostic tolerances
+WARNING 128/4 fused_over_staged token differences
+WARNING 128/4 fused_over_pair_buf token differences
+WARNING 128/4 staged_over_pair_buf token differences
+WARNING 1024/4: 28/28 nonexact layers; within diagnostic tolerances
+13 warnings. Inspect summary.json before using timing results.
+Primary: fused / staged. Pair_buf uses SGLang attention. All arms store CH_A INT8. No native or peak memory claim.

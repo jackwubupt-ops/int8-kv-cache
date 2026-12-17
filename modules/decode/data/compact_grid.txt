@@ -1,0 +1,14 @@
+EXP27 | FULL | same capacity, fixed-length, complete offline calls
+Validation PASS | primary compact vs cached at 3520x4 MIXED
+144 timed calls, 336 first-step layer checks
+Input x B | grid | BF16 Cached Compact tok/s | compact / cached | wins | compact / BF16
+3520x4 | 64 -> 56 | 104.637 102.293 102.103 | -0.186% | 9/16 | -2.422%
+  Round deltas (%) +0.063 +0.043 -0.842 -0.008 MIXED
+  By first arm (%) {'cached': -0.373, 'compact': 0.001}
+7040x2 | 128 -> 111 | 50.020 49.314 49.400 | +0.173% | 8/16 | -1.240%
+  Round deltas (%) +0.083 +0.309 +0.368 -0.065 MIXED
+  By first arm (%) {'cached': 0.111, 'compact': 0.235}
+2112x4 | 64 -> 34 | 136.272 134.161 134.119 | -0.031% | 10/16 | -1.580%
+  Round deltas (%) +0.041 -0.202 +0.073 -0.042 MIXED
+  By first arm (%) {'cached': -0.126, 'compact': 0.063}
+Grid reductions are launch counts only. No kernel-only timing, accuracy or online serving claim.

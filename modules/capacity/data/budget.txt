@@ -1,0 +1,23 @@
+EXP24 | FULL | offline fixed request sets
+Execution: COMPLETE
+Validation: PASS_WITH_NOTES
+Performance (primary): FASTER_ALL
+Full calls 184 | short diagnostic calls 72 | live layer checks 1792
+Named buffers only (not process peaks): native 448.055 MiB, same 248.123 MiB, wide 443.123 MiB
+3520x4 native split -> wide packed: 71.857 -> 102.213 tok/s  +42.245%  FASTER_ALL  rounds +42.501 +43.310 +40.256 +42.952
+3520x4 same split -> wide packed: 71.366 -> 102.213 tok/s  +43.223%  FASTER_ALL  rounds +43.861 +43.373 +41.767 +43.918
+3520x4 wide split -> wide packed: 70.769 -> 102.213 tok/s  +44.433%  FASTER_ALL  rounds +44.398 +45.818 +41.260 +46.323
+7040x2 native split -> wide packed: 35.245 -> 49.524 tok/s  +40.511%  FASTER_ALL  rounds +40.126 +40.935 +39.700 +41.300
+7040x2 same split -> wide packed: 35.077 -> 49.524 tok/s  +41.187%  FASTER_ALL  rounds +40.504 +43.374 +40.744 +40.141
+7040x2 wide split -> wide packed: 35.270 -> 49.524 tok/s  +40.412%  FASTER_ALL  rounds +39.181 +41.026 +39.191 +42.283
+Matched shapes: same INT8 vs BF16 | wide INT8 vs same INT8
+1920x1@0  +2.306% FASTER_ALL   -0.210% MIXED
+1920x2@0  +0.548% MIXED   -0.259% MIXED
+1920x4@0  -0.496% MIXED   -0.408% MIXED
+3520x2@0  -0.605% MIXED   -0.907% MIXED
+3520x2@2  -0.760% SLOWER_ALL   -0.768% MIXED
+7040x1@0  -0.198% MIXED   +0.061% MIXED
+7040x1@1  -0.758% MIXED   +1.046% MIXED
+NOTE 3520x4 token sequences changed with batch size
+NOTE 7040x2 token sequences changed with batch size
+No task accuracy, GPU peak, kernel-only speed or online serving claim.

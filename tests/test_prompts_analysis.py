@@ -85,6 +85,6 @@ def test_base_qwen_models_are_rejected_for_chat_prompts(name):
         check_model_name(name)
 
 
-@pytest.mark.parametrize("name", ["Qwen/Qwen2.5-1.5B-Instruct", "/tmp/tiny-model"])
+@pytest.mark.parametrize("name", ["Qwen/Qwen2.5-1.5B-Instruct", "fixtures/tiny-model"])
 def test_instruct_and_local_models_are_accepted(name):
     check_model_name(name)

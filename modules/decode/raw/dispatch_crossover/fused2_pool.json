@@ -1,0 +1,9 @@
+{
+  "scale_bytes": 114688,
+  "slots": 8193,
+  "layers": 28,
+  "dtype": "torch.int8",
+  "kv_bytes": 234909696,
+  "work_bytes": 1892352,
+  "scratch_bytes": 16779264
+}

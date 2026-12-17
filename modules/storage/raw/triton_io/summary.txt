@@ -1,0 +1,35 @@
+EXP14 | full | warmed, offline. Triton tests passed.
+mode      input B  out_tok/s batch_ms  TTFT_ms TPOT_ms sampled_max_MiB
+native      128 1      58.45  1083.65   22.697  17.274 15736.000 worker NVML MiB
+native     1024 1      54.56  1170.18   93.444  17.086 15868.000 worker NVML MiB
+native      128 4     223.24  1145.69        -       - 15868.000 worker NVML MiB
+native     1024 4     173.05  1476.11        -       - 16368.000 worker NVML MiB
+int8        128 1      45.00  1426.95   26.244  22.497 15474.000 worker NVML MiB
+int8       1024 1      42.53  1505.87   96.836  22.450 15622.000 worker NVML MiB
+int8        128 4     168.07  1525.94        -       - 15622.000 worker NVML MiB
+int8       1024 4     143.80  1781.33        -       - 16122.000 worker NVML MiB
+write       128 1      49.43  1293.80   25.376  20.075 15474.000 worker NVML MiB
+write      1024 1      46.77  1365.53   95.776  20.173 15622.000 worker NVML MiB
+write       128 4     187.45  1366.12        -       - 15622.000 worker NVML MiB
+write      1024 4     151.35  1690.66        -       - 16122.000 worker NVML MiB
+read        128 1      45.29  1414.73   24.836  22.177 15458.000 worker NVML MiB
+read       1024 1      43.07  1483.32   94.740  22.093 15610.000 worker NVML MiB
+read        128 4     170.31  1501.27        -       - 15610.000 worker NVML MiB
+read       1024 4     141.98  1796.80        -       - 16110.000 worker NVML MiB
+both        128 1      48.83  1313.68   23.712  20.193 15458.000 worker NVML MiB
+both       1024 1      47.23  1353.84   93.871  20.020 15610.000 worker NVML MiB
+both        128 4     185.05  1372.41        -       - 15610.000 worker NVML MiB
+both       1024 4     156.23  1638.66        -       - 16110.000 worker NVML MiB
+128/1 write: 320/320 match, vs INT8 1.0986x, vs native 0.8457x
+128/1 read: 320/320 match, vs INT8 1.0065x, vs native 0.7748x
+128/1 both: 320/320 match, vs INT8 1.0852x, vs native 0.8354x
+1024/1 write: 320/320 match, vs INT8 1.0997x, vs native 0.8573x
+1024/1 read: 320/320 match, vs INT8 1.0127x, vs native 0.7894x
+1024/1 both: 320/320 match, vs INT8 1.1106x, vs native 0.8657x
+128/4 write: 1280/1280 match, vs INT8 1.1153x, vs native 0.8397x
+128/4 read: 1280/1280 match, vs INT8 1.0133x, vs native 0.7629x
+128/4 both: 1280/1280 match, vs INT8 1.1010x, vs native 0.8289x
+1024/4 write: 1280/1280 match, vs INT8 1.0525x, vs native 0.8746x
+1024/4 read: 1280/1280 match, vs INT8 0.9874x, vs native 0.8204x
+1024/4 both: 1280/1280 match, vs INT8 1.0865x, vs native 0.9028x
+Ratios are aggregate throughput. Fixed engine order. Check memory scope in summary.json.

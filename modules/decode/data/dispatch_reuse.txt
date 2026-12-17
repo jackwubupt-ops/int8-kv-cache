@@ -1,0 +1,10 @@
+EXP21 | CH_A INT8 fused baseline vs cached dispatch + per-layer outputs
+input    B     baseline    cached    delta%   paired wins    baseline-first / cached-first ratios
+  128    1      58.45     58.87   +0.718  4/6   1.00182 / 1.01256
+ 1024    1      54.61     54.94   +0.590  6/6   1.00389 / 1.00791
+  128    4     219.80    221.85   +0.932  5/6   1.01316 / 1.00547
+ 1024    4     172.55    172.69   +0.076  4/6   1.00013 / 1.00139
+ 1920    1      51.00     51.17   +0.335  5/6   1.00056 / 1.00615
+ 1920    4     139.57    139.00   -0.403  3/6   1.00038 / 0.99160
+Same engine. Ratios = cached / baseline. No BF16, task accuracy or peak memory inference.
+REVIEW 1920/4 ranking changed with order

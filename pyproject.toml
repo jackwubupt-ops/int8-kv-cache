@@ -1,8 +1,8 @@
 [project]
 name = "int8kv"
 version = "0.1.0"
-description = "Dynamic INT8 KV cache quantization experiments for Qwen2.5"
-requires-python = ">=3.9"
+description = "Static per-channel INT8 KV cache studies for Qwen2.5"
+requires-python = ">=3.10"
 dependencies = [
   "torch>=2.6",
   "transformers==4.57.6",
@@ -23,4 +23,4 @@ build-backend = "setuptools.build_meta"
 packages = ["int8kv"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "tests_stage4"]
+testpaths = ["tests"]

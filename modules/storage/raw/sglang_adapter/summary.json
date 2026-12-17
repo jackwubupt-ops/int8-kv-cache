@@ -1,0 +1,53 @@
+{
+  "reference": {
+    "pool": {
+      "kind": "pool",
+      "dtype": "torch.bfloat16",
+      "layers": 28,
+      "slots": 2049,
+      "payload": 117497856,
+      "step_bytes": 114688
+    },
+    "write_events": 1792,
+    "verified_read_events": 3584
+  },
+  "int8": {
+    "pool": {
+      "kind": "pool",
+      "dtype": "torch.int8",
+      "layers": 28,
+      "slots": 2049,
+      "payload": 58748928,
+      "step_bytes": 114688
+    },
+    "write_events": 1792,
+    "verified_read_events": 3584
+  },
+  "validation": "PASS",
+  "warnings": [],
+  "pairs": [
+    {
+      "id": 855,
+      "matching_tokens": 16,
+      "first_mismatch": null
+    },
+    {
+      "id": 298,
+      "matching_tokens": 16,
+      "first_mismatch": null
+    },
+    {
+      "id": 719,
+      "matching_tokens": 16,
+      "first_mismatch": null
+    },
+    {
+      "id": 376,
+      "matching_tokens": 16,
+      "first_mismatch": null
+    }
+  ],
+  "matching_tokens": 64,
+  "generated_tokens": 64,
+  "write_traces_equal": true
+}

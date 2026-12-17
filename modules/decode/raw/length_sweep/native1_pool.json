@@ -1,0 +1,9 @@
+{
+  "dtype": "torch.bfloat16",
+  "slots": 8193,
+  "layers": 28,
+  "kv_bytes": 469819392,
+  "work_bytes": 0,
+  "scratch_bytes": 0,
+  "scale_bytes": 0
+}

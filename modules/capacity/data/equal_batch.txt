@@ -1,0 +1,22 @@
+EXP25 | FULL | equal 14848 slots; different memory use
+Execution: COMPLETE
+Validation: PASS_WITH_NOTES
+Performance (primary): SLOWER_ALL
+Timed calls 96 | separate replay calls 12 | live layer checks 840
+Primary: 3520x4 packed INT8 vs packed BF16. Relative to left-hand throughput.
+3520x4 packed: 104.161 -> 102.210 tok/s  -1.873%  SLOWER_ALL  rounds -1.495 -2.258 -1.111 -2.624
+3520x4 split: 72.050 -> 70.770 tok/s  -1.775%  SLOWER_ALL  rounds -0.423 -2.270 -1.996 -2.395
+3520x4 bf16_batch: 72.050 -> 104.161 tok/s  +44.569%  FASTER_ALL  rounds +45.154 +43.688 +43.754 +45.694
+3520x4 int8_batch: 70.770 -> 102.210 tok/s  +44.425%  FASTER_ALL  rounds +43.591 +43.706 +45.052 +45.351
+3520x4 native / 256 positions: free changed 0, fixed top1 changed 0, with tie 0
+3520x4 wide / 256 positions: free changed 1, fixed top1 changed 1, with tie 1
+7040x2 packed: 49.677 -> 49.468 tok/s  -0.420%  SLOWER_ALL  rounds -1.165 -0.081 -0.245 -0.184
+7040x2 split: 35.187 -> 35.256 tok/s  +0.196%  MIXED  rounds +2.500 -0.266 -0.608 -0.796
+7040x2 bf16_batch: 35.187 -> 49.677 tok/s  +41.178%  FASTER_ALL  rounds +42.786 +41.267 +39.975 +40.700
+7040x2 int8_batch: 35.256 -> 49.468 tok/s  +40.310%  FASTER_ALL  rounds +37.680 +41.529 +40.487 +41.568
+7040x2 native / 128 positions: free changed 17, fixed top1 changed 2, with tie 2
+7040x2 wide / 128 positions: free changed 3, fixed top1 changed 2, with tie 2
+NOTE 3520x4 wide: batch-sensitive decisions
+NOTE 7040x2 native: batch-sensitive decisions
+NOTE 7040x2 wide: batch-sensitive decisions
+Replay uses EXP24 INT8 split histories. No accuracy or online performance claim.

@@ -1,0 +1,16 @@
+EXP11 | CH_A paged INT8 storage vs CH_A BF16 roundtrip reference
+prompts = 16
+slot_checks = 280
+decode_positions = 768
+decode_matches = 768
+prefill_matches = 16
+kv_digest_checks = 896
+kv_digest_mismatches = 0
+max_abs_logit_delta = 0.0
+sglang_version = None
+validation = PASS
+Payload only (MiB). Savings include static steps and equal slot maps on both sides.
+512 slots: BF16 28.00 MiB, INT8 14.00 MiB; incl. metadata saved 49.602%
+2048 slots: BF16 112.00 MiB, INT8 56.00 MiB; incl. metadata saved 49.895%
+8192 slots: BF16 448.00 MiB, INT8 224.00 MiB; incl. metadata saved 49.969%
+No end-to-end throughput, total process memory or SGLang serving claim.

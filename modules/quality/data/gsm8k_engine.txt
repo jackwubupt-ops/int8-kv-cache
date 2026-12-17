@@ -1,0 +1,7 @@
+EXP26 | FULL | GSM8K paired free generation | validation PASS
+256 questions | 512 outputs | 112 live cached checks | EOS + last numeric box
+BF16     233/256 (91.016%) cap=0 no_box=0
+Cached   233/256 (91.016%) cap=0 no_box=0
+Cached minus BF16 +0.000 pp | BF16 only 3 | Cached only 3 | exact two-sided McNemar p=1
+Different sequences 151 | changed numeric boxes 10
+No claim of equivalence, online speed or isolated quantization effect.

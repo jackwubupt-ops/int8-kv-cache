@@ -1,0 +1,30 @@
+[
+  {
+    "case": "ties",
+    "n": 1,
+    "slots": 7,
+    "write_equal": true,
+    "read_equal": true
+  },
+  {
+    "case": "decode",
+    "n": 4,
+    "slots": 19,
+    "write_equal": true,
+    "read_equal": true
+  },
+  {
+    "case": "prefill",
+    "n": 128,
+    "slots": 257,
+    "write_equal": true,
+    "read_equal": true
+  },
+  {
+    "case": "long",
+    "n": 4096,
+    "slots": 8193,
+    "write_equal": true,
+    "read_equal": true
+  }
+]
